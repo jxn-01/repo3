@@ -2,4 +2,7 @@ body { font-family: system-ui, Arial, sans-serif; padding: 2rem; }
 .app { max-width: 780px; margin: 0 auto; }
 textarea { width: 100%; font-size: 1rem; margin-bottom: 0.5rem }
 button { padding: 0.5rem 1rem; font-size: 1rem }
+.model-selector { margin-bottom: 1rem; }
+.model-selector button { margin-right: 0.5rem; }
+.model-selector button.active { background: #2563eb; color: white; }
 .result { background: #f6f8fa; padding: 1rem; white-space: pre-wrap }
